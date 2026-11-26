@@ -8,7 +8,7 @@
 <h1 align="center">Tim Stohn</h1>
 
 <p align="center">
-  Modelling signaling on the single-cell level • Understanding Signal Flow • Fast & memory efficient software
+  Modelling signaling on the single-cell level • Fast & memory efficient software
 <p align="center">
 <p align="center">
   Combine AI with network biology to build explainable models of cell signaling and predict drug effects
